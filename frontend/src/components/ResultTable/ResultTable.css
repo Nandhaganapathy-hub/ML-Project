@@ -1,0 +1,182 @@
+.result-table-section {
+  margin-bottom: 32px;
+}
+
+.result-table-header {
+  margin-bottom: 16px;
+}
+
+.result-table-header h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.result-table-header p {
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+  margin-bottom: 12px;
+}
+
+.result-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.result-table th {
+  background: var(--bg-tertiary);
+  padding: 12px 16px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+  border-bottom: 1px solid var(--border-color);
+  white-space: nowrap;
+}
+
+.result-table td {
+  padding: 10px 16px;
+  border-bottom: 1px solid var(--border-color);
+  vertical-align: middle;
+  transition: background var(--transition-fast);
+}
+
+.result-table tr:last-child td {
+  border-bottom: none;
+}
+
+.result-table tbody tr:hover td {
+  background: rgba(99, 102, 241, 0.04);
+}
+
+/* Lowest grade row highlight */
+.row-lowest td {
+  background: rgba(239, 68, 68, 0.05) !important;
+}
+
+.lowest-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-left: 8px;
+  padding: 2px 8px;
+  border-radius: var(--radius-full);
+  background: rgba(239, 68, 68, 0.12);
+  color: var(--danger);
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* Column widths */
+.th-num, .td-num { width: 40px; text-align: center; color: var(--text-muted); }
+.th-name { min-width: 200px; }
+.th-credit, .td-credit { width: 80px; text-align: center; }
+.th-grade, .td-grade { width: 80px; text-align: center; }
+.th-points, .td-points { width: 80px; text-align: center; font-weight: 700; }
+.th-action, .td-action { width: 50px; text-align: center; }
+
+/* Inline editable fields */
+.inline-input {
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  padding: 6px 8px;
+  color: var(--text-primary);
+  font-family: inherit;
+  font-size: 14px;
+  width: 100%;
+  transition: all var(--transition-fast);
+  outline: none;
+}
+
+.inline-input:hover {
+  border-color: var(--border-color);
+  background: var(--bg-tertiary);
+}
+
+.inline-input:focus {
+  border-color: var(--accent-primary);
+  background: var(--bg-secondary);
+  box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.15);
+}
+
+.inline-select {
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  padding: 6px 24px 6px 8px;
+  color: var(--text-primary);
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  outline: none;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='10' viewBox='0 0 24 24' fill='none' stroke='%236868a0' stroke-width='2'%3E%3Cpolyline points='6,9 12,15 18,9'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 6px center;
+  transition: all var(--transition-fast);
+}
+
+.inline-select:hover {
+  border-color: var(--border-color);
+  background-color: var(--bg-tertiary);
+}
+
+.inline-select:focus {
+  border-color: var(--accent-primary);
+  box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.15);
+}
+
+.grade-select {
+  font-weight: 700;
+}
+
+/* Icon button */
+.btn-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border: none;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  background: transparent;
+  transition: all var(--transition-fast);
+}
+
+.btn-icon-danger {
+  color: var(--text-muted);
+}
+
+.btn-icon-danger:hover {
+  background: rgba(239, 68, 68, 0.1);
+  color: var(--danger);
+}
+
+.add-subject-btn {
+  margin-top: 4px;
+}
+
+@media (max-width: 640px) {
+  .th-name { min-width: 140px; }
+  .result-table th,
+  .result-table td {
+    padding: 8px 10px;
+    font-size: 13px;
+  }
+}

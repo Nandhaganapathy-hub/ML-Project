@@ -1,0 +1,127 @@
+.target-calculator {
+  margin-bottom: 32px;
+}
+
+.target-header {
+  margin-bottom: 20px;
+}
+
+.target-header h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.target-header p {
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+/* Form */
+.target-form {
+  display: flex;
+  gap: 16px;
+  align-items: flex-end;
+  flex-wrap: wrap;
+}
+
+.target-field {
+  flex: 1;
+  min-width: 140px;
+}
+
+.target-field label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 6px;
+}
+
+.target-btn {
+  white-space: nowrap;
+}
+
+/* Result */
+.target-result {
+  margin-top: 24px;
+  padding: 24px;
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.06), rgba(168, 85, 247, 0.06));
+  border: 1px solid rgba(99, 102, 241, 0.15);
+  border-radius: var(--radius-lg);
+}
+
+.target-result-impossible {
+  background: linear-gradient(135deg, rgba(239, 68, 68, 0.06), rgba(245, 158, 11, 0.06));
+  border-color: rgba(239, 68, 68, 0.2);
+}
+
+.target-result-flow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  margin-bottom: 16px;
+}
+
+.target-result-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.target-result-label {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+}
+
+.target-result-value {
+  font-size: 36px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.target-arrow {
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+.target-result-note {
+  text-align: center;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.target-impossible-note {
+  color: var(--danger) !important;
+}
+
+@media (max-width: 640px) {
+  .target-form {
+    flex-direction: column;
+  }
+
+  .target-field {
+    width: 100%;
+  }
+
+  .target-result-flow {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .target-arrow {
+    transform: rotate(90deg);
+  }
+
+  .target-result-value {
+    font-size: 28px;
+  }
+}

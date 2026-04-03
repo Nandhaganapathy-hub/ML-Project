@@ -1,0 +1,121 @@
+.gpa-summary {
+  margin-bottom: 32px;
+}
+
+.gpa-summary-header h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+/* GPA Circle */
+.gpa-display {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.gpa-circle {
+  position: relative;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: conic-gradient(
+    var(--gpa-color, var(--accent-primary)) calc(var(--gpa-percent, 0) * 1%),
+    var(--bg-tertiary) 0%
+  );
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 0 30px rgba(99, 102, 241, 0.15);
+}
+
+.gpa-circle::before {
+  content: "";
+  position: absolute;
+  inset: 8px;
+  border-radius: 50%;
+  background: var(--bg-secondary);
+}
+
+.gpa-value {
+  position: relative;
+  z-index: 1;
+  font-size: 32px;
+  font-weight: 800;
+  color: var(--text-primary);
+  line-height: 1;
+}
+
+.gpa-max {
+  position: relative;
+  z-index: 1;
+  font-size: 12px;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.gpa-details {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.gpa-label {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.gpa-stats {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.gpa-stat {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+/* Save Section */
+.gpa-save-section {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding-top: 16px;
+  border-top: 1px solid var(--border-color);
+}
+
+.gpa-save-section .select {
+  max-width: 200px;
+}
+
+.btn-saved {
+  background: var(--success) !important;
+  color: #fff;
+  box-shadow: 0 2px 12px rgba(16, 185, 129, 0.3);
+}
+
+@media (max-width: 480px) {
+  .gpa-display {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .gpa-save-section {
+    flex-direction: column;
+  }
+
+  .gpa-save-section .select {
+    max-width: 100%;
+  }
+}
